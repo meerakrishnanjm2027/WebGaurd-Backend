@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# ML Models (Too large for GitHub, and you don't want to expose your proprietary model)
+models/*.pkl
+models/*.h5
+models/*.onnx
