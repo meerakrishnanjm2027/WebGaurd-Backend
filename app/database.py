@@ -2,6 +2,9 @@ import os
 from supabase import create_client, Client
 from dotenv import load_dotenv
 
+load_dotenv()
+# ... rest of the file ...
+
 # Load variables from .env file for local development
 load_dotenv()
 
