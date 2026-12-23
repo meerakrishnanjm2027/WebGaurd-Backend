@@ -1,9 +1,10 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from .database import supabase
-from .ml_model import predict_phishing
+from app.database import supabase
+from app.ml_model import predict_phishing, MODEL_LOADED
 import os
+
 
 app = FastAPI(title="Phishing & Vulnerability ML API")
 
